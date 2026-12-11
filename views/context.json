@@ -15,38 +15,38 @@
       "y": -17
     },
     "CoolSpineSystemContext::Surgeon": {
-      "x": 164,
-      "y": -188
+      "x": 348,
+      "y": -61
     },
     "CoolSpineSystemContext::Anesthesiologist": {
-      "x": 193,
-      "y": 76
+      "x": 353,
+      "y": 35
     },
     "CoolSpineSystem::CoolSpineDevice": {
-      "x": 465,
-      "y": -368
+      "x": 514,
+      "y": -126
     },
     "CoolSpineSystemContext::Patient": {
-      "x": 464,
-      "y": 120
+      "x": 526,
+      "y": 73
     },
     "CoolSpineSystemContext::CsfDrain": {
-      "x": 775,
-      "y": -31
+      "x": 670,
+      "y": -12
     }
   },
   "hiddenEdges": [],
   "view": {
-    "tx": 467.65274725274725,
-    "ty": 414.2901098901099,
-    "s": 0.8703296703296703
+    "tx": -94.12800000000038,
+    "ty": 429.4892500000001,
+    "s": 1.9965000000000006
   },
   "options": {
     "attrs": false,
     "parts": false,
-    "keywords": true,
-    "edgeLabels": true,
+    "keywords": false,
+    "edgeLabels": false,
     "packages": false,
-    "docsOnNode": true
+    "docsOnNode": false
   }
 }

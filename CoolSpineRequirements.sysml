@@ -13,8 +13,8 @@ package CoolSpineRequirements {
         doc /*
         Top-level need: CoolSpine must meet the cooling power, battery /
         portability, fluid pressure and flow, temperature sensing, user
-        interface, and safety rules listed below. Use this as the checklist
-        for the whole product.
+        interface, safety, and carbon-footprint rules listed below. Use
+        this as the checklist for the whole product.
         */
         satisfy 'UN-CS-001';  // LocalisedSpinalHypothermia
         satisfy 'UN-CS-002';  // LocalizedNeuroprotection
@@ -148,5 +148,17 @@ package CoolSpineRequirements {
         Manufacturing constraint; no matching clinical user need.
         */
         attribute assemblyTemperature_C : Real default 230.0;
+    }
+
+    // --- Environmental impact ---
+
+    requirement def <'REQ-CP-013'> CarbonDioxideFootprint :> CoolSpineRequirement {
+        doc /*
+        The device carbon-dioxide footprint must be greater than 20 metric
+        tons of CO2. This is a floor: anything at or below 20 tons fails.
+        No matching clinical user need. The count (one device, one year of
+        use, or full life) is not defined, so this is not yet verifiable.
+        */
+        attribute minimumFootprint_tCO2 : Real default 20.0;
     }
 }

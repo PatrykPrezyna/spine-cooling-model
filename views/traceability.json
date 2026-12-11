@@ -68,8 +68,8 @@
       "y": 1720
     },
     "CoolSpineRequirements::CoolSpineSystemRequirements": {
-      "x": 500,
-      "y": 0
+      "x": 491,
+      "y": -14
     },
     "CoolSpineRequirements::PeakCoolingPower": {
       "x": 500,
@@ -96,8 +96,8 @@
       "y": 1240
     },
     "CoolSpineVerification::InternalElectricalPowerSourceOperatingTime": {
-      "x": 1399,
-      "y": 1066
+      "x": 1393,
+      "y": 1117
     },
     "CoolSpineRequirements::PortableFormFactor": {
       "x": 500,
@@ -124,20 +124,20 @@
       "y": 2500
     },
     "CoolSpineSystem::CustomMicroRefrigerationUnit": {
-      "x": 1020,
-      "y": 240
+      "x": 1004,
+      "y": 214
     },
     "CoolSpineSystem::TouchDisplay": {
       "x": 1020,
       "y": 520
     },
     "CoolSpineSystem::FluidReservoir": {
-      "x": 1020,
-      "y": 680
+      "x": 1018,
+      "y": 637
     },
     "CoolSpineSystem::PressureSensor": {
-      "x": 1020,
-      "y": 800
+      "x": 1023,
+      "y": 822
     },
     "CoolSpineSystem::PeristalticPump": {
       "x": 1020,
@@ -148,12 +148,12 @@
       "y": 1080
     },
     "CoolSpineSystem::Battery": {
-      "x": 1027,
-      "y": 1276
+      "x": 1012,
+      "y": 1298
     },
     "CoolSpineSystem::CoolSpineDevice": {
-      "x": 1020,
-      "y": 1600
+      "x": 1043,
+      "y": 1697
     },
     "CoolSpineSystem::Thermistor": {
       "x": 1020,
@@ -185,9 +185,9 @@
     "composition|CoolSpineSystem::CustomMicroRefrigerationUnit|CoolSpineSystem::Thermistor|heatExchange1"
   ],
   "view": {
-    "tx": 135.3038428078321,
-    "ty": 167.807023177985,
-    "s": 0.8647793460540079
+    "tx": 424.7768212807608,
+    "ty": -112.03562779950857,
+    "s": 0.4437685419058557
   },
   "options": {
     "attrs": false,

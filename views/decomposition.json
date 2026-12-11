@@ -32,12 +32,12 @@
   ],
   "nodes": {
     "CoolSpineSystem::CoolSpineDevice": {
-      "x": 281,
-      "y": -531
+      "x": 301,
+      "y": -658
     },
     "CoolSpineSystem::Battery": {
-      "x": -380,
-      "y": -122
+      "x": -316,
+      "y": -138
     },
     "CoolSpineSystem::Catheter": {
       "x": 670,
@@ -157,12 +157,12 @@
     "connector|CoolSpineSystem::PeristalticPump|CoolSpineSystem::FluidReservoir|warmSalineToReservoir"
   ],
   "view": {
-    "tx": 518.0702371218315,
-    "ty": 478.017170891251,
-    "s": 0.6372853638593623
+    "tx": 632.5685344602863,
+    "ty": 564.6760357443493,
+    "s": 0.579350330781239
   },
   "options": {
-    "attrs": true,
+    "attrs": false,
     "parts": false,
     "keywords": false,
     "edgeLabels": false,

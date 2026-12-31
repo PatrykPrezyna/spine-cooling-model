@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "name": "System requirements",
+  "description": "Each stakeholder need, and the system requirements derived from it.",
+  "elements": [
+    "StakeholderNeeds::LocalizedNeuroprotection",
+    "SystemRequirements::PeakCoolingPower",
+    "SystemRequirements::SteadyStateCoolingPower",
+    "StakeholderNeeds::LocalisedSpinalHypothermia",
+    "SystemRequirements::UncalibratedTemperatureAccuracy",
+    "StakeholderNeeds::ClinicianAdjustableControl",
+    "SystemRequirements::AppropriateUserInterface",
+    "SystemRequirements::HoldTargetTemperature",
+    "StakeholderNeeds::ContinuousTemperatureMonitoring",
+    "SystemRequirements::CommonTemperatureSensorTechnology",
+    "SystemRequirements::DisplayTemperatures",
+    "StakeholderNeeds::FollowPatientThroughCare",
+    "SystemRequirements::OperationWithoutGroundPower",
+    "StakeholderNeeds::CompactMobileFootprint",
+    "SystemRequirements::PortableFormFactor",
+    "StakeholderNeeds::OperationalSafetyMonitoring",
+    "SystemRequirements::SafetyMonitoringAndFailSafes",
+    "StakeholderNeeds::ReliableCatheterInterface",
+    "SystemRequirements::OperatingPressure",
+    "SystemRequirements::MaximumFlowRate",
+    "SystemRequirements::TemperatureSensorSize",
+    "SystemRequirements::SalineIsolatedFromCsf",
+    "StakeholderNeeds::DesignVerificationEvidence",
+    "StakeholderNeeds::SensorsSurviveAssembly",
+    "SystemRequirements::AssemblyTemperatureResilience"
+  ],
+  "nodes": {
+    "StakeholderNeeds::LocalizedNeuroprotection": {
+      "x": 40,
+      "y": 40
+    },
+    "SystemRequirements::PeakCoolingPower": {
+      "x": 480,
+      "y": 40
+    },
+    "SystemRequirements::SteadyStateCoolingPower": {
+      "x": 480,
+      "y": 220
+    },
+    "StakeholderNeeds::LocalisedSpinalHypothermia": {
+      "x": 40,
+      "y": 400
+    },
+    "SystemRequirements::UncalibratedTemperatureAccuracy": {
+      "x": 480,
+      "y": 400
+    },
+    "StakeholderNeeds::ClinicianAdjustableControl": {
+      "x": 40,
+      "y": 580
+    },
+    "SystemRequirements::AppropriateUserInterface": {
+      "x": 480,
+      "y": 580
+    },
+    "SystemRequirements::HoldTargetTemperature": {
+      "x": 480,
+      "y": 760
+    },
+    "StakeholderNeeds::ContinuousTemperatureMonitoring": {
+      "x": 40,
+      "y": 940
+    },
+    "SystemRequirements::CommonTemperatureSensorTechnology": {
+      "x": 480,
+      "y": 940
+    },
+    "SystemRequirements::DisplayTemperatures": {
+      "x": 480,
+      "y": 1120
+    },
+    "StakeholderNeeds::FollowPatientThroughCare": {
+      "x": 40,
+      "y": 1300
+    },
+    "SystemRequirements::OperationWithoutGroundPower": {
+      "x": 480,
+      "y": 1300
+    },
+    "StakeholderNeeds::CompactMobileFootprint": {
+      "x": 40,
+      "y": 1480
+    },
+    "SystemRequirements::PortableFormFactor": {
+      "x": 480,
+      "y": 1480
+    },
+    "StakeholderNeeds::OperationalSafetyMonitoring": {
+      "x": 40,
+      "y": 1660
+    },
+    "SystemRequirements::SafetyMonitoringAndFailSafes": {
+      "x": 480,
+      "y": 1660
+    },
+    "StakeholderNeeds::ReliableCatheterInterface": {
+      "x": 40,
+      "y": 1840
+    },
+    "SystemRequirements::OperatingPressure": {
+      "x": 480,
+      "y": 1840
+    },
+    "SystemRequirements::MaximumFlowRate": {
+      "x": 480,
+      "y": 2020
+    },
+    "SystemRequirements::TemperatureSensorSize": {
+      "x": 480,
+      "y": 2200
+    },
+    "SystemRequirements::SalineIsolatedFromCsf": {
+      "x": 480,
+      "y": 2380
+    },
+    "StakeholderNeeds::DesignVerificationEvidence": {
+      "x": 40,
+      "y": 2560
+    },
+    "StakeholderNeeds::SensorsSurviveAssembly": {
+      "x": 40,
+      "y": 2740
+    },
+    "SystemRequirements::AssemblyTemperatureResilience": {
+      "x": 480,
+      "y": 2740
+    }
+  },
+  "hiddenEdges": [],
+  "view": null,
+  "options": {
+    "attrs": false
+  }
+}

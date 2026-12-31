@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "name": "Interconnections",
+  "description": "The subsystems and components of the system and what they exchange.",
+  "elements": [
+    "Architecture::UPS",
+    "Architecture::Battery",
+    "Architecture::Controller",
+    "Architecture::RaspberryPi",
+    "Architecture::PowerHat",
+    "Architecture::AdafruitAnalogInput",
+    "Architecture::TouchDisplay",
+    "Architecture::CustomMicroRefrigerationUnit",
+    "Architecture::Compressor",
+    "Architecture::CoolPlate",
+    "Architecture::HeatExchangerTemperatureSensor1",
+    "Architecture::HeatExchangerTemperatureSensor2",
+    "Architecture::PeristalticPump",
+    "Architecture::PumpInletPressureSensor",
+    "Architecture::PumpOutletPressureSensor",
+    "Architecture::FluidReservoir",
+    "Architecture::SalineInletTemperatureSensor",
+    "Architecture::SalineOutletTemperatureSensor",
+    "Architecture::CartridgeInPlaceSensor",
+    "Architecture::Catheter",
+    "Architecture::CsfTemperatureSensor",
+    "Architecture::EnclosureAndCart"
+  ],
+  "nodes": {
+    "Architecture::UPS": {
+      "x": 340,
+      "y": 0
+    },
+    "Architecture::Battery": {
+      "x": 0,
+      "y": 0
+    },
+    "Architecture::Controller": {
+      "x": 1080,
+      "y": 330
+    },
+    "Architecture::RaspberryPi": {
+      "x": 1020,
+      "y": 0
+    },
+    "Architecture::PowerHat": {
+      "x": 680,
+      "y": 0
+    },
+    "Architecture::AdafruitAnalogInput": {
+      "x": 1400,
+      "y": 150
+    },
+    "Architecture::TouchDisplay": {
+      "x": 1400,
+      "y": 0
+    },
+    "Architecture::CustomMicroRefrigerationUnit": {
+      "x": 0,
+      "y": 330
+    },
+    "Architecture::Compressor": {
+      "x": -200,
+      "y": 860
+    },
+    "Architecture::CoolPlate": {
+      "x": 160,
+      "y": 860
+    },
+    "Architecture::HeatExchangerTemperatureSensor1": {
+      "x": 0,
+      "y": 580
+    },
+    "Architecture::HeatExchangerTemperatureSensor2": {
+      "x": 320,
+      "y": 580
+    },
+    "Architecture::PeristalticPump": {
+      "x": 1120,
+      "y": 1060
+    },
+    "Architecture::PumpInletPressureSensor": {
+      "x": 1600,
+      "y": 580
+    },
+    "Architecture::PumpOutletPressureSensor": {
+      "x": 1960,
+      "y": 580
+    },
+    "Architecture::FluidReservoir": {
+      "x": 700,
+      "y": 860
+    },
+    "Architecture::SalineInletTemperatureSensor": {
+      "x": 610,
+      "y": 580
+    },
+    "Architecture::SalineOutletTemperatureSensor": {
+      "x": 900,
+      "y": 580
+    },
+    "Architecture::CartridgeInPlaceSensor": {
+      "x": 480,
+      "y": 190
+    },
+    "Architecture::Catheter": {
+      "x": 1360,
+      "y": 860
+    },
+    "Architecture::CsfTemperatureSensor": {
+      "x": 1280,
+      "y": 580
+    },
+    "Architecture::EnclosureAndCart": {
+      "x": 1500,
+      "y": 330
+    }
+  },
+  "hiddenEdges": [],
+  "view": null,
+  "options": {
+    "attrs": false
+  }
+}

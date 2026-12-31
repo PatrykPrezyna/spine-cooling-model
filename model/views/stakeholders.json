@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "name": "Stakeholders",
+  "description": "Each stakeholder, and the stakeholder needs they stated. A need says why they care. It is not yet a system requirement.",
+  "elements": [
+    "Stakeholders::Stakeholder",
+    "Stakeholders::Customer",
+    "Stakeholders::RegulatoryStakeholder",
+    "Stakeholders::OtherStakeholder",
+    "Stakeholders::Patient",
+    "StakeholderNeeds::LocalizedNeuroprotection",
+    "Stakeholders::Surgeon",
+    "StakeholderNeeds::LocalisedSpinalHypothermia",
+    "Stakeholders::Anesthesiologist",
+    "StakeholderNeeds::ClinicianAdjustableControl",
+    "StakeholderNeeds::ContinuousTemperatureMonitoring",
+    "StakeholderNeeds::FollowPatientThroughCare",
+    "StakeholderNeeds::CompactMobileFootprint",
+    "StakeholderNeeds::OperationalSafetyMonitoring",
+    "Stakeholders::CatheterSupplier",
+    "StakeholderNeeds::ReliableCatheterInterface",
+    "Stakeholders::RegulatoryAuthority",
+    "StakeholderNeeds::DesignVerificationEvidence"
+  ],
+  "nodes": {
+    "Stakeholders::Stakeholder": {
+      "x": -780,
+      "y": 867
+    },
+    "Stakeholders::Customer": {
+      "x": -360,
+      "y": 399
+    },
+    "Stakeholders::RegulatoryStakeholder": {
+      "x": -360,
+      "y": 1335
+    },
+    "Stakeholders::OtherStakeholder": {
+      "x": -360,
+      "y": 1127
+    },
+    "Stakeholders::Patient": {
+      "x": 60,
+      "y": 40
+    },
+    "StakeholderNeeds::LocalizedNeuroprotection": {
+      "x": 480,
+      "y": 65
+    },
+    "Stakeholders::Surgeon": {
+      "x": 60,
+      "y": 256
+    },
+    "StakeholderNeeds::LocalisedSpinalHypothermia": {
+      "x": 480,
+      "y": 281
+    },
+    "Stakeholders::Anesthesiologist": {
+      "x": 60,
+      "y": 675
+    },
+    "StakeholderNeeds::ClinicianAdjustableControl": {
+      "x": 480,
+      "y": 472
+    },
+    "StakeholderNeeds::ContinuousTemperatureMonitoring": {
+      "x": 480,
+      "y": 598
+    },
+    "StakeholderNeeds::FollowPatientThroughCare": {
+      "x": 480,
+      "y": 724
+    },
+    "StakeholderNeeds::CompactMobileFootprint": {
+      "x": 480,
+      "y": 834
+    },
+    "StakeholderNeeds::OperationalSafetyMonitoring": {
+      "x": 480,
+      "y": 944
+    },
+    "Stakeholders::CatheterSupplier": {
+      "x": 60,
+      "y": 1094
+    },
+    "StakeholderNeeds::ReliableCatheterInterface": {
+      "x": 480,
+      "y": 1111
+    },
+    "Stakeholders::RegulatoryAuthority": {
+      "x": 60,
+      "y": 1294
+    },
+    "StakeholderNeeds::DesignVerificationEvidence": {
+      "x": 480,
+      "y": 1327
+    }
+  },
+  "hiddenEdges": [],
+  "view": {
+    "tx": 756.2450749464668,
+    "ty": 72.22162740899358,
+    "s": 0.6057815845824411
+  },
+  "options": {
+    "attrs": false,
+    "parts": false,
+    "keywords": false,
+    "edgeLabels": true,
+    "packages": false,
+    "docsOnNode": true
+  }
+}

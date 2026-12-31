@@ -1,0 +1,55 @@
+# Written by stakeholder_analysis.py: where the activity stands. The list itself is in the SysML model.
+methodology: product-development
+activity: define-stakeholder-needs
+method: need-per-stakeholder
+status: done
+system: CoolSpine
+outputs:
+  - stakeholders.sysml
+  - stakeholder_needs.sysml
+  - views/stakeholders.json
+stakeholders:
+  - name: Patient
+    category: customer
+    relation: affected
+    interacts: true
+    needs:
+      - UN-CS-002
+  - name: Surgeon
+    category: customer
+    relation: affected
+    interacts: true
+    needs:
+      - UN-CS-001
+  - name: Anesthesiologist
+    category: customer
+    relation: affected
+    interacts: true
+    needs:
+      - UN-CS-004
+      - UN-CS-006
+      - UN-CS-007
+      - UN-CS-008
+      - UN-CS-009
+  - name: CatheterSupplier
+    category: other
+    relation: supports
+    interacts: false
+    needs:
+      - UN-CS-005
+  - name: RegulatoryAuthority
+    category: regulatory
+    relation: influences
+    interacts: false
+    needs:
+      - UN-CS-011
+  - name: DevelopmentTeam
+    category: internal
+    relation: supports
+    interacts: false
+    needs:
+      - UN-CS-010
+exit:
+  - id: each-has-need
+    met: true
+    text: Every stakeholder outside the team (not internal) has at least one stakeholder need.

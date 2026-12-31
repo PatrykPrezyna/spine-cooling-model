@@ -1,0 +1,269 @@
+# Written by system_architecture.py. The parts and interfaces are in architecture.sysml.
+methodology: product-development
+activity: decompose-the-system
+method: schematic-and-chunks
+status: done
+system: CoolSpine
+outputs:
+  - architecture.sysml
+  - views/decomposition.json
+subsystems:
+  - name: PowerSystem
+    described: true
+    requirements: []
+    components:
+      - name: UPS
+        described: true
+        requirements:
+          - REQ-CP-003
+      - name: Battery
+        described: true
+        requirements:
+          - REQ-CP-003
+  - name: Controller
+    described: true
+    requirements: []
+    components:
+      - name: RaspberryPi
+        described: true
+        requirements:
+          - REQ-CP-006
+          - REQ-CP-008
+          - REQ-CP-014
+      - name: PowerHat
+        described: true
+        requirements: []
+      - name: AdafruitAnalogInput
+        described: true
+        requirements: []
+      - name: TouchDisplay
+        described: true
+        requirements:
+          - REQ-CP-007
+          - REQ-CP-015
+  - name: CustomMicroRefrigerationUnit
+    described: true
+    requirements:
+      - REQ-CP-001
+      - REQ-CP-002
+    components:
+      - name: Compressor
+        described: true
+        requirements: []
+      - name: CoolPlate
+        described: true
+        requirements: []
+      - name: HeatExchangerTemperatureSensor1
+        described: true
+        requirements:
+          - REQ-CP-009
+          - REQ-CP-010
+          - REQ-CP-011
+          - REQ-CP-012
+      - name: HeatExchangerTemperatureSensor2
+        described: true
+        requirements:
+          - REQ-CP-009
+          - REQ-CP-010
+          - REQ-CP-011
+          - REQ-CP-012
+  - name: SalineLoop
+    described: true
+    requirements: []
+    components:
+      - name: PeristalticPump
+        described: true
+        requirements:
+          - REQ-CP-005
+          - REQ-CP-006
+        components:
+          - name: PumpInletPressureSensor
+            described: true
+            requirements:
+              - REQ-CP-005
+          - name: PumpOutletPressureSensor
+            described: true
+            requirements:
+              - REQ-CP-005
+      - name: FluidReservoir
+        described: true
+        requirements:
+          - REQ-CP-005
+        components:
+          - name: SalineInletTemperatureSensor
+            described: true
+            requirements:
+              - REQ-CP-009
+              - REQ-CP-010
+              - REQ-CP-011
+              - REQ-CP-012
+          - name: SalineOutletTemperatureSensor
+            described: true
+            requirements:
+              - REQ-CP-009
+              - REQ-CP-010
+              - REQ-CP-011
+              - REQ-CP-012
+      - name: CartridgeInPlaceSensor
+        described: true
+        requirements:
+          - REQ-CP-008
+  - name: Catheter
+    described: true
+    requirements:
+      - REQ-CP-016
+    components:
+      - name: CsfTemperatureSensor
+        described: true
+        requirements:
+          - REQ-CP-009
+          - REQ-CP-010
+          - REQ-CP-011
+          - REQ-CP-012
+  - name: EnclosureAndCart
+    described: true
+    requirements:
+      - REQ-CP-004
+interfaces:
+  - from: Battery
+    to: UPS
+    item: Backup power when wall power is gone
+    kind: energy
+  - from: UPS
+    to: PowerHat
+    item: DC power for the controller
+    kind: energy
+  - from: PowerHat
+    to: RaspberryPi
+    item: DC power for the Raspberry Pi
+    kind: energy
+  - from: AdafruitAnalogInput
+    to: RaspberryPi
+    item: Digitized sensor readings over I2C
+    kind: signal
+  - from: RaspberryPi
+    to: TouchDisplay
+    item: Screen content and touch input
+    kind: signal
+  - from: Controller
+    to: PeristalticPump
+    item: Pump speed command
+    kind: signal
+  - from: Controller
+    to: CustomMicroRefrigerationUnit
+    item: Cooling on and off command
+    kind: signal
+  - from: Compressor
+    to: CoolPlate
+    item: Refrigerant
+    kind: material
+  - from: CoolPlate
+    to: HeatExchangerTemperatureSensor1
+    item: Heat exchanger temperature at probe 1
+    kind: energy
+  - from: CoolPlate
+    to: HeatExchangerTemperatureSensor2
+    item: Heat exchanger temperature at probe 2
+    kind: energy
+  - from: HeatExchangerTemperatureSensor1
+    to: Controller
+    item: Heat exchanger temperature 1
+    kind: signal
+  - from: HeatExchangerTemperatureSensor2
+    to: Controller
+    item: Heat exchanger temperature 2
+    kind: signal
+  - from: PumpInletPressureSensor
+    to: Controller
+    item: Pump inlet pressure
+    kind: signal
+  - from: PumpOutletPressureSensor
+    to: Controller
+    item: Pump outlet pressure
+    kind: signal
+  - from: PumpInletPressureSensor
+    to: PumpOutletPressureSensor
+    item: Saline through the pump head
+    kind: material
+  - from: SalineInletTemperatureSensor
+    to: Controller
+    item: Temperature of the returning saline
+    kind: signal
+  - from: SalineOutletTemperatureSensor
+    to: Controller
+    item: Temperature of the cold saline
+    kind: signal
+  - from: CsfTemperatureSensor
+    to: Controller
+    item: CSF temperature
+    kind: signal
+  - from: CartridgeInPlaceSensor
+    to: Controller
+    item: Cartridge seated or not
+    kind: signal
+  - from: FluidReservoir
+    to: Catheter
+    item: Cold saline
+    kind: material
+  - from: Catheter
+    to: PeristalticPump
+    item: Warmer saline from the catheter
+    kind: material
+  - from: PeristalticPump
+    to: FluidReservoir
+    item: Warmer saline back to the reservoir
+    kind: material
+  - from: FluidReservoir
+    to: CoolPlate
+    item: Heat taken out of the saline
+    kind: energy
+  - from: EnclosureAndCart
+    to: Controller
+    item: Mounting of the device
+    kind: mechanical
+  - from: Patient
+    to: Catheter
+    item: Heat from the CSF
+    kind: energy
+    external: true
+  - from: Surgeon
+    to: Catheter
+    item: Placement in the intrathecal space
+    kind: mechanical
+    external: true
+  - from: Anesthesiologist
+    to: TouchDisplay
+    item: Target temperature and start and stop commands
+    kind: signal
+    external: true
+  - from: MainsPower
+    to: UPS
+    item: AC power
+    kind: energy
+    external: true
+  - from: Catheter
+    to: CsfDrain
+    item: CSF drained by gravity
+    kind: material
+    external: true
+  - from: CustomMicroRefrigerationUnit
+    to: OperatingRoom
+    item: Heat rejected to the room
+    kind: energy
+    external: true
+  - from: EnclosureAndCart
+    to: IntensiveCareUnit
+    item: The device moved with the patient
+    kind: mechanical
+    external: true
+hints: []
+exit:
+  - id: has-subsystems
+    met: true
+    text: The system has at least two subsystems.
+  - id: each-part-described
+    met: true
+    text: Every subsystem and component has a one-line description.
+  - id: each-requirement-satisfied
+    met: true
+    text: Every system requirement is satisfied by at least one subsystem or component.

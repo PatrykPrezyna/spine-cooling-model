@@ -1,0 +1,15 @@
+{
+  "docs": {
+    "Architecture::PeristalticPump": "https://www.dropbox.com/scl/fo/8b3mw9g9ypl7wskv2l3ke/ABx2qa0SfmW5QyslOgWLLz4?rlkey=e0a45ap4vmilufxl12b8zvx47&dl=0",
+    "Architecture::Battery": "https://www.dropbox.com/scl/fi/jt893x64xh7fg8q57two9/Data_Sheet_K2B24V11EB_BATTERY.pdf?rlkey=2gvr20ffl3ozbtzj3imzgav86&dl=0",
+    "Architecture::RaspberryPi": "https://www.dropbox.com/scl/fi/n51zv4jg7fjbn156hox63/RaspberrypiGPIO.png?rlkey=6c8ttyw2d8vbnnhl5zmiqitvz&dl=0",
+    "Architecture::AdafruitAnalogInput": "https://www.dropbox.com/scl/fo/sukmep5wr3wyyyvnbibw8/AJgluE14TLV9cGsuUC0miYM?rlkey=2r0gebr1oly7sy7yuwlttx4j7&dl=0",
+    "ComponentTypes::PressureSensor": "https://www.dropbox.com/scl/fi/t3xd4nayjsrj9s2gguoaf/Pressure_Sensors_Spec_Sheet.pdf?rlkey=ayseegcvjvmu4jdppveagbq8y&dl=0",
+    "Architecture::TouchDisplay": "https://www.dropbox.com/scl/fi/lg3iruldakswtdcjppcqr/RP-008246-DS-1-7-inch-display-mechanical-drawing.pdf?rlkey=mzaekzt4kevvg2uv4gfc8aqsw&dl=0",
+    "Architecture::CustomMicroRefrigerationUnit": "https://www.dropbox.com/scl/fo/rwwuora3x7bf1qo13sulp/ACGZ9-D2Z6uweMqT-YVSev0?rlkey=zgtrfle92x671ryg11jcmmb7p&dl=0"
+  },
+  "version": 1,
+  "treeOpen": true,
+  "expertMode": false,
+  "activeView": "context"
+}

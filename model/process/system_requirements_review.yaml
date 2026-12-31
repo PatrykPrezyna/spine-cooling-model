@@ -1,0 +1,17 @@
+# What the team still works on in Define system requirements: the open issues.
+# Everything else, the reviews included, is in the SysML model.
+issues:
+  - text: At 50 mL/min, 250 W warms the saline by about 72 °C and 150 W by about 43 °C. If the power is meant to come from the patient through the saline, it does not fit the flow limit. Say where the cooling power is measured.
+    requirements:
+      - REQ-CP-001
+      - REQ-CP-002
+      - REQ-CP-006
+  - text: The CSF target band is 30 to 36 °C in the needs and in REQ-CP-009, and 30 to 34 °C in the project charter and the earlier description of the patient. Decide which band applies.
+    requirements:
+      - REQ-CP-009
+      - REQ-CP-014
+  - text: REQ-CP-004 has no size or weight limit, so it cannot be verified yet.
+    requirements:
+      - REQ-CP-004
+  - text: REQ-CP-013 of the earlier model asked for a carbon footprint of more than 20 t CO2. It had no user need, no counting basis, and reads as reversed, so it is not carried over. Restate it with a need, or drop it.
+  - text: UN-CS-001 asks for a rapidly deployable device, and no requirement sets a setup time.

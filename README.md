@@ -105,11 +105,20 @@ For SysML validation from the AI, install the free [JamieD SysML v2 support](htt
 
 ---
 
+## The model in the SE assistant
+
+`model/` holds the CoolSpine model for the hosted SE assistant, in the files its guided activities use. The assistant reads this folder and commits changes back to it. It leaves everything else in this repository alone. Who can open the project there is decided by who has access to this repository on GitHub.
+
+The `.sysml` files at the repository root are the earlier version of the model. The assistant does not read them, and changes to one version do not reach the other.
+
+---
+
 ## What’s in this folder
 
-The model is at the repository root:
+The earlier model is at the repository root:
 
 ```text
+├── model/                  # The model in the hosted SE assistant
 ├── *.sysml                 # The model (requirements, system, context, use cases, …)
 ├── views/                  # Named diagrams (one JSON file per view)
 ├── layout.json             # Doc links, active view, shared UI state

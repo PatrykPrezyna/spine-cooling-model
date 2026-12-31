@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "name": "Decomposition",
+  "description": "The system, its subsystems, and their components.",
+  "elements": [
+    "Architecture::CoolSpineArchitecture",
+    "Architecture::PowerSystem",
+    "Architecture::UPS",
+    "Architecture::Battery",
+    "Architecture::Controller",
+    "Architecture::RaspberryPi",
+    "Architecture::PowerHat",
+    "Architecture::AdafruitAnalogInput",
+    "Architecture::TouchDisplay",
+    "Architecture::CustomMicroRefrigerationUnit",
+    "Architecture::Compressor",
+    "Architecture::CoolPlate",
+    "Architecture::HeatExchangerTemperatureSensor1",
+    "Architecture::HeatExchangerTemperatureSensor2",
+    "Architecture::SalineLoop",
+    "Architecture::PeristalticPump",
+    "Architecture::PumpInletPressureSensor",
+    "Architecture::PumpOutletPressureSensor",
+    "Architecture::FluidReservoir",
+    "Architecture::SalineInletTemperatureSensor",
+    "Architecture::SalineOutletTemperatureSensor",
+    "Architecture::CartridgeInPlaceSensor",
+    "Architecture::Catheter",
+    "Architecture::CsfTemperatureSensor",
+    "Architecture::EnclosureAndCart"
+  ],
+  "nodes": {
+    "Architecture::CoolSpineArchitecture": {
+      "x": 992,
+      "y": 40
+    },
+    "Architecture::PowerSystem": {
+      "x": 60,
+      "y": 224
+    },
+    "Architecture::UPS": {
+      "x": 100,
+      "y": 374
+    },
+    "Architecture::Battery": {
+      "x": 100,
+      "y": 484
+    },
+    "Architecture::Controller": {
+      "x": 450,
+      "y": 224
+    },
+    "Architecture::RaspberryPi": {
+      "x": 490,
+      "y": 374
+    },
+    "Architecture::PowerHat": {
+      "x": 490,
+      "y": 468
+    },
+    "Architecture::AdafruitAnalogInput": {
+      "x": 490,
+      "y": 562
+    },
+    "Architecture::TouchDisplay": {
+      "x": 490,
+      "y": 688
+    },
+    "Architecture::CustomMicroRefrigerationUnit": {
+      "x": 807,
+      "y": 224
+    },
+    "Architecture::Compressor": {
+      "x": 847,
+      "y": 374
+    },
+    "Architecture::CoolPlate": {
+      "x": 847,
+      "y": 468
+    },
+    "Architecture::HeatExchangerTemperatureSensor1": {
+      "x": 847,
+      "y": 578
+    },
+    "Architecture::HeatExchangerTemperatureSensor2": {
+      "x": 847,
+      "y": 672
+    },
+    "Architecture::SalineLoop": {
+      "x": 1171,
+      "y": 224
+    },
+    "Architecture::PeristalticPump": {
+      "x": 1211,
+      "y": 374
+    },
+    "Architecture::PumpInletPressureSensor": {
+      "x": 1251,
+      "y": 468
+    },
+    "Architecture::PumpOutletPressureSensor": {
+      "x": 1251,
+      "y": 562
+    },
+    "Architecture::FluidReservoir": {
+      "x": 1211,
+      "y": 656
+    },
+    "Architecture::SalineInletTemperatureSensor": {
+      "x": 1251,
+      "y": 766
+    },
+    "Architecture::SalineOutletTemperatureSensor": {
+      "x": 1251,
+      "y": 860
+    },
+    "Architecture::CartridgeInPlaceSensor": {
+      "x": 1211,
+      "y": 954
+    },
+    "Architecture::Catheter": {
+      "x": 1567,
+      "y": 224
+    },
+    "Architecture::CsfTemperatureSensor": {
+      "x": 1607,
+      "y": 374
+    },
+    "Architecture::EnclosureAndCart": {
+      "x": 1923,
+      "y": 224
+    }
+  },
+  "hiddenEdges": [],
+  "view": {
+    "tx": 37.28240343347636,
+    "ty": 178.76051502145924,
+    "s": 0.6540772532188841
+  },
+  "options": {
+    "attrs": false,
+    "parts": false,
+    "keywords": false,
+    "edgeLabels": true,
+    "packages": false,
+    "docsOnNode": true
+  }
+}

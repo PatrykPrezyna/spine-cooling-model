@@ -1,0 +1,48 @@
+# Written by context_diagram.py: where the activity stands. The context itself is in the SysML model.
+methodology: product-development
+activity: define-system-context
+method: context-diagram
+status: done
+system: CoolSpine
+purpose: Cools the CSF, and with it the spinal cord, by circulating chilled saline in a closed loop through a catheter.
+outputs:
+  - context.sysml
+  - views/context.json
+entities:
+  - name: Patient
+    kind: person
+    direction: in
+    definedIn: Stakeholders
+  - name: Surgeon
+    kind: person
+    direction: in
+    definedIn: Stakeholders
+  - name: Anesthesiologist
+    kind: person
+    direction: both
+    definedIn: Stakeholders
+  - name: MainsPower
+    kind: system
+    direction: in
+  - name: CsfDrain
+    kind: system
+    direction: out
+  - name: OperatingRoom
+    kind: environment
+    direction: out
+  - name: IntensiveCareUnit
+    kind: environment
+    direction: both
+exit:
+  - id: has-system
+    met: true
+    text: The system is named and has a one-line purpose.
+  - id: has-entity
+    met: true
+    text: At least one external entity is listed.
+  - id: each-has-kind
+    met: true
+    text: Every entity is tagged as person, system, or environment.
+  - id: each-has-interaction
+    met: true
+    text: Every entity has an interaction line.

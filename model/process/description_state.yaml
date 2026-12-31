@@ -1,0 +1,11 @@
+# Written by project_description.py. The description itself is in the model.
+methodology: product-development
+activity: describe-the-project
+method: short-description
+status: done
+system: CoolSpine
+description: CoolSpine is a portable device that cools the spinal cord of a patient during surgery or an acute ischemic injury. It circulates chilled saline in a closed loop through a catheter in the intrathecal space, so surgeons and anesthesiologists can protect the spinal tissue while the rest of the body stays at normal temperature.
+exit:
+  - id: has-description
+    text: The project has a description of what it is about.
+    met: true

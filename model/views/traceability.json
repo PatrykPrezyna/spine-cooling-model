@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "name": "Traceability",
+  "elements": [],
+  "nodes": {},
+  "hiddenEdges": [],
+  "view": null,
+  "options": {
+    "attrs": false,
+    "parts": false,
+    "keywords": false,
+    "edgeLabels": false,
+    "packages": false,
+    "docsOnNode": true
+  },
+  "created": "2026-12-31T12:00:00Z",
+  "kind": "traceability",
+  "description": "From each stakeholder to the needs, the system requirements, the elements that satisfy them, and their verification."
+}

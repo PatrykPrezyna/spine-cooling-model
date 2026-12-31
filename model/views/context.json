@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "name": "Context",
+  "description": "The system of interest in the middle, and the people, systems, and places that interact with it.",
+  "elements": [
+    "Project::CoolSpine",
+    "Stakeholders::Patient",
+    "Stakeholders::Surgeon",
+    "Stakeholders::Anesthesiologist",
+    "Context::MainsPower",
+    "Context::CsfDrain",
+    "Context::OperatingRoom",
+    "Context::IntensiveCareUnit"
+  ],
+  "nodes": {
+    "Project::CoolSpine": {
+      "x": 326,
+      "y": 306
+    },
+    "Stakeholders::Patient": {
+      "x": 60,
+      "y": 40
+    },
+    "Stakeholders::Surgeon": {
+      "x": 323,
+      "y": 40
+    },
+    "Stakeholders::Anesthesiologist": {
+      "x": 598,
+      "y": 40
+    },
+    "Context::MainsPower": {
+      "x": 952,
+      "y": 409
+    },
+    "Context::CsfDrain": {
+      "x": 952,
+      "y": 349
+    },
+    "Context::OperatingRoom": {
+      "x": 308,
+      "y": 602
+    },
+    "Context::IntensiveCareUnit": {
+      "x": 453,
+      "y": 602
+    }
+  },
+  "hiddenEdges": [],
+  "view": {
+    "tx": -5.166101694915255,
+    "ty": 70.52083748753739,
+    "s": 1.3674975074775673
+  },
+  "options": {
+    "attrs": false,
+    "parts": false,
+    "keywords": false,
+    "edgeLabels": true,
+    "packages": false,
+    "docsOnNode": true
+  }
+}

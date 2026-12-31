@@ -1,0 +1,133 @@
+# Written by system_requirements.py: where the activity stands. The requirements themselves are in the SysML model.
+methodology: product-development
+activity: define-system-requirements
+method: ears
+status: done
+system: CoolSpine
+outputs:
+  - system_requirements.sysml
+  - views/system-requirements.json
+needs:
+  - id: UN-CS-002
+    name: LocalizedNeuroprotection
+    requirements:
+      - REQ-CP-001
+      - REQ-CP-002
+  - id: UN-CS-001
+    name: LocalisedSpinalHypothermia
+    requirements:
+      - REQ-CP-009
+  - id: UN-CS-004
+    name: ClinicianAdjustableControl
+    requirements:
+      - REQ-CP-007
+      - REQ-CP-014
+  - id: UN-CS-006
+    name: ContinuousTemperatureMonitoring
+    requirements:
+      - REQ-CP-011
+      - REQ-CP-015
+  - id: UN-CS-007
+    name: FollowPatientThroughCare
+    requirements:
+      - REQ-CP-003
+  - id: UN-CS-008
+    name: CompactMobileFootprint
+    requirements:
+      - REQ-CP-004
+  - id: UN-CS-009
+    name: OperationalSafetyMonitoring
+    requirements:
+      - REQ-CP-008
+  - id: UN-CS-005
+    name: ReliableCatheterInterface
+    requirements:
+      - REQ-CP-005
+      - REQ-CP-006
+      - REQ-CP-010
+      - REQ-CP-016
+  - id: UN-CS-011
+    name: DesignVerificationEvidence
+    requirements: []
+    deferred: Met by the design verification records in verification.sysml, not by a property of the device.
+  - id: UN-CS-010
+    name: SensorsSurviveAssembly
+    requirements:
+      - REQ-CP-012
+requirements:
+  - id: REQ-CP-001
+    name: PeakCoolingPower
+    need: UN-CS-002
+    kind: performance
+  - id: REQ-CP-002
+    name: SteadyStateCoolingPower
+    need: UN-CS-002
+    kind: performance
+  - id: REQ-CP-003
+    name: OperationWithoutGroundPower
+    need: UN-CS-007
+    kind: performance
+    verification: test
+  - id: REQ-CP-004
+    name: PortableFormFactor
+    need: UN-CS-008
+    kind: constraint
+  - id: REQ-CP-005
+    name: OperatingPressure
+    need: UN-CS-005
+    kind: performance
+  - id: REQ-CP-006
+    name: MaximumFlowRate
+    need: UN-CS-005
+    kind: performance
+    critical: safety
+  - id: REQ-CP-007
+    name: AppropriateUserInterface
+    need: UN-CS-004
+    kind: interface
+    critical: regulation
+  - id: REQ-CP-008
+    name: SafetyMonitoringAndFailSafes
+    need: UN-CS-009
+    kind: function
+    critical: safety
+  - id: REQ-CP-009
+    name: UncalibratedTemperatureAccuracy
+    need: UN-CS-001
+    kind: performance
+  - id: REQ-CP-010
+    name: TemperatureSensorSize
+    need: UN-CS-005
+    kind: constraint
+  - id: REQ-CP-011
+    name: CommonTemperatureSensorTechnology
+    need: UN-CS-006
+    kind: constraint
+  - id: REQ-CP-012
+    name: AssemblyTemperatureResilience
+    need: UN-CS-010
+    kind: constraint
+  - id: REQ-CP-014
+    name: HoldTargetTemperature
+    need: UN-CS-004
+    kind: function
+  - id: REQ-CP-015
+    name: DisplayTemperatures
+    need: UN-CS-006
+    kind: function
+  - id: REQ-CP-016
+    name: SalineIsolatedFromCsf
+    need: UN-CS-005
+    kind: constraint
+    critical: safety
+issues:
+  open: 5
+  resolved: 0
+hints: []
+exit:
+  - id: needs-present
+    met: true
+    text: Stakeholder needs from the previous activity are available.
+  - id: each-need-addressed
+    met: true
+    text: Every stakeholder need has at least one system requirement or an explicit deferred reason.

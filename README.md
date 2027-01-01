@@ -113,6 +113,7 @@ The model is at the repository root:
 ├── *.sysml                 # The model (requirements, system, context, use cases, …)
 ├── views/                  # Named diagrams (one JSON file per view)
 ├── layout.json             # Doc links, active view, shared UI state
+├── tasks.json              # Tasks of the project, shown on the Tasks page of the Explorer
 ├── Spec/                   # Local specs, datasheets, drawings (git-ignored)
 ├── SystemExplorer.exe      # Double-click launcher for the Explorer
 ├── Viewer.cmd              # Rebuilds and opens the view-only Viewer

@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "next": 2,
+  "assistant": "read",
+  "tasks": [
+    {
+      "id": "TASK-1",
+      "type": "task",
+      "title": "Repeat the backup battery test without a restart, with tubing and cartridge installed",
+      "description": "Example task, taken from the \"Next run\" note of the experiment of 2026-11-17 (Experiments/20261117_Backup_Battery_Runtime_and_Voltage_Decay).\n\nThat run lasted 72 minutes, but it included a restart and had no tubing or cartridge in place.\n\nDone when one uninterrupted run on the battery is logged in raw_data/, with tubing and cartridge installed, and the README says whether the device was still operating at 30 minutes.",
+      "status": "todo",
+      "priority": "medium",
+      "assignee": "",
+      "parent": "",
+      "links": [
+        "REQ-CP-003",
+        "VER-CP-003",
+        "CoolSpineSystem::Battery"
+      ],
+      "createdBy": "Claude",
+      "created": "2027-01-01T09:04:43Z",
+      "updated": "2027-01-01T09:04:43Z"
+    }
+  ]
+}
